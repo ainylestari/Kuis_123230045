@@ -9,9 +9,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Game App',
+      title: 'Menu MBG',
       debugShowCheckedModeBanner: false,
-      home: login(),
+      home: Login(),
     );
   }
 }
